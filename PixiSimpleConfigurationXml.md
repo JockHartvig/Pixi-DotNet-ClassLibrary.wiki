@@ -10,11 +10,11 @@ Supports reading, creating and updating simple configuration files in XML format
 </Settings>
 ````
 
-**Methods
+##Methods
 
-**Event
+##Event
 
-**Exceptions
+##Exceptions
 
 
 [Goto wiki Home](https://github.com/JockHartvig/Pixi-DotNet-ClassLibrary/wiki)
