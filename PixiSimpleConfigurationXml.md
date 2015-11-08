@@ -17,13 +17,13 @@ Supports reading, creating and updating simple configuration files in XML format
 <tc>Name </tc> <tc>Description</tc>
 </tr>
 <tr>
-|  FileFolder        |                                                 |
+<tc>FileFolder</tc>
 </tr>
 <tr>
-|  FileName          | hhjkhhk                                         |
+<tc>FileName</tc>
 </tr>
 <tr>
-|  FilePath          |                                                 |
+<tc>FilePath</tc>
 </tr>
 </Table>
 ##Methods
