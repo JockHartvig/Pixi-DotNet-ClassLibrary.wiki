@@ -23,7 +23,7 @@ Supports reading, creating and updating simple configuration files in XML format
 <td>FileName</td> <td></td>
 </tr>
 <tr>
-<td>FilePath</td><td></td>
+<td>FilePath</td><td>Gets the physical path to the configuration file.</td>
 </tr>
 </Table>
 ##Methods
