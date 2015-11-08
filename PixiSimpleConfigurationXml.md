@@ -9,8 +9,16 @@ Supports reading, creating and updating simple configuration files in XML format
   <Item2>Value2</Item2>
 </Settings>
 ````
+##Properties
+
+###FileFolder
+
+###FileName
+
+###FilePath
 
 ##Methods
+
 
 ##Event
 
