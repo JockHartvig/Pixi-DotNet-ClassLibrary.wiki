@@ -68,14 +68,10 @@ None.
 </tr>
 </Table>
 
-###-NET exceptions thrown
-** - <Table>
+###.NET exceptions thrown
+<Table>
 <tr>
 <td>**System.ArgumentException**</td> <td>FilePath or FileFolder not filled with a value</td>
-</tr>
-<tr>
-<td>**PixiConfigFileNotExistException**
-</td> <td></td>
 </tr>
 </Table>
 
