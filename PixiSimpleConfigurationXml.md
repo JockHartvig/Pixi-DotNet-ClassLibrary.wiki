@@ -14,7 +14,7 @@ Supports reading, creating and updating simple configuration files in XML format
 ##Properties
 <Table>
 <tr>
-|  Name              |  Description                                    |
+<tc>Name <\tc> <tc>Description<\tc>
 <\tr>
 <tr>
 |  FileFolder        |                                                 |
