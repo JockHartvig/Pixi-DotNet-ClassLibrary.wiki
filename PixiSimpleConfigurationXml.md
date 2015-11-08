@@ -32,6 +32,16 @@ None.
 
 ##Exceptions
 
+###Pixi exception thrown
+**PixiConfigFileAllreadyExistException**
+
+**PixiConfigFileNotExistException**
+
+###-NET exceptions thrown
+
+**System.ArgumentException** - FilePath or FileFolder not filled with a value
+
+
 
 
 [Goto wiki Home](https://github.com/JockHartvig/Pixi-DotNet-ClassLibrary/wiki)
