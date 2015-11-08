@@ -1,0 +1,1 @@
+Class PixiSimpleConfigurationXml - still in working mode
