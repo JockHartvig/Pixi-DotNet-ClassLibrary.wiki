@@ -59,19 +59,17 @@ None.
 ###Pixi exception thrown
 <Table>
 <tr>
-<td>**PixiConfigFileAllreadyExistException**
-</td><td></td>
+<td>PixiConfigFileAllreadyExistException</td><td></td>
 </tr>
 <tr>
-<td>**PixiConfigFileNotExistException**
-</td> <td></td>
+<td>PixiConfigFileNotExistException</td> <td></td>
 </tr>
 </Table>
 
 ###.NET exceptions thrown
 <Table>
 <tr>
-<td>**System.ArgumentException**</td> <td>FilePath or FileFolder not filled with a value</td>
+<td>System.ArgumentException</td> <td>FilePath or FileFolder not filled with a value</td>
 </tr>
 </Table>
 
