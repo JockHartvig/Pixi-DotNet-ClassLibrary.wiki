@@ -1,1 +1,1 @@
-Pixi-DotNet-ClassLibrary - still in working mode
+Pixi-DotNet-ClassLibrary - still in draft mode
