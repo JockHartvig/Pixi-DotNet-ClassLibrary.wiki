@@ -16,9 +16,8 @@ Supports reading, creating and updating simple configuration files in XML format
 |  Name              |  Description                                    |
 |--------------------|--------------------------------|
 |  FileFolder        |                                                 |
-|--------------------|--------------------------------|
 |  FileName          |                                                 |
-|--------------------|-------------------------------                  |
+|                    |                                                 |
 |  FilePath          |                                                 |
 
 ##Methods
