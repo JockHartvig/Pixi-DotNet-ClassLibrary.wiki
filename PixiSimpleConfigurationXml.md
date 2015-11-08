@@ -27,21 +27,41 @@ Supports reading, creating and updating simple configuration files in XML format
 </tr>
 </Table>
 ##Methods
+<Table>
+<tr>
+<td>Name </td> <td>Description</td>
+</tr>
+<tr>
+<td>CreateConfigFile()</td><td></td>
+</tr>
+<tr>
+<td>CreateConfigFile(string, string)</td> <td></td>
+</tr>
+<tr>
+<td>ReadConfigFile()</td><td></td>
+</tr>
+<tr>
+<td>ReadConfigFile(string, string)</td><td></td>
+</tr>
+<tr>
+<td>SaveConfigFile()</td><td></td>
+</tr>
+<tr>
+<td>SaveConfigFile(string, string)</td><td></td>
+</tr>
+</Table>
 
 
 ##Events
-
 None.
 
 ##Exceptions
-
 ###Pixi exception thrown
 **PixiConfigFileAllreadyExistException**
 
 **PixiConfigFileNotExistException**
 
 ###-NET exceptions thrown
-
 **System.ArgumentException** - FilePath or FileFolder not filled with a value
 
 
