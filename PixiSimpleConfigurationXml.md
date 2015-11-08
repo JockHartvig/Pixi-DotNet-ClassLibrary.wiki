@@ -12,14 +12,14 @@ Supports reading, creating and updating simple configuration files in XML format
 **Namespace:** Pixi.Configuration
 
 ##Properties
-
+<Table>
 |  Name              |  Description                                    |
 |--------------------|-------------------------------------------------|
 |  FileFolder        |                                                 |
 |  FileName          | hhjkhhk                                         |
 |                    | cc                                              |
 |  FilePath          |                                                 |
-
+<\Table>
 ##Methods
 
 
