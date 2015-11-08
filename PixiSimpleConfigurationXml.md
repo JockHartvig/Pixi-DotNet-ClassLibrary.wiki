@@ -7,7 +7,8 @@ Supports reading, creating and updating simple configuration files in XML format
 <Settings>
   <Item1>Value1</Item1>
   <Item2>Value2</Item2>
-</Settings>````
+</Settings>
+````
 
 **Methods
 
