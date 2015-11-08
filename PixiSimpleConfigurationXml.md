@@ -13,18 +13,28 @@ Supports reading, creating and updating simple configuration files in XML format
 
 ##Properties
 
-###FileFolder
+FileFolder
 
-###FileName
+FileName
 
-###FilePath
+FilePath
+
+--------------------------------------------------
+!Name              ! Desription
+---------------------------------------------------
+! FileFolder       !
+----------------------------------------------------
+
 
 ##Methods
 
 
-##Event
+##Events
+
+None.
 
 ##Exceptions
+
 
 
 [Goto wiki Home](https://github.com/JockHartvig/Pixi-DotNet-ClassLibrary/wiki)
