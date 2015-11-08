@@ -13,20 +13,14 @@ Supports reading, creating and updating simple configuration files in XML format
 
 ##Properties
 
-FileFolder
-
-FileName
-
-FilePath
-
 --------------------+-----------------------------
-! Name              ! Desription
+  Name                Description
 --------------------+-------------------------------
-! FileFolder        !
+  FileFolder         
 ----------------------------------------------------
-! FileName
+  FileName
 ---------------------------------------------------
-! FilePath
+  FilePath
 ---------------------------------------------------
 
 ##Methods
