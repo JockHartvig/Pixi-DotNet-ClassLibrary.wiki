@@ -14,10 +14,10 @@ Supports reading, creating and updating simple configuration files in XML format
 ##Properties
 
 |  Name              |  Description                                    |
-|--------------------|--------------------------------|
+|--------------------|-------------------------------------------------|
 |  FileFolder        |                                                 |
-|  FileName          |                                                 |
-|                    |                                                 |
+|  FileName          | hhjkhhk                                         |
+|                    | cc                                              |
 |  FilePath          |                                                 |
 
 ##Methods
