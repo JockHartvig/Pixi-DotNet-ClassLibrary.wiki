@@ -13,12 +13,18 @@ Supports reading, creating and updating simple configuration files in XML format
 
 ##Properties
 <Table>
+<tr>
 |  Name              |  Description                                    |
-|--------------------|-------------------------------------------------|
+<\tr>
+<tr>
 |  FileFolder        |                                                 |
+<\tr>
+<tr>
 |  FileName          | hhjkhhk                                         |
-|                    | cc                                              |
+<\tr>
+<tr>
 |  FilePath          |                                                 |
+<\tr>
 <\Table>
 ##Methods
 
