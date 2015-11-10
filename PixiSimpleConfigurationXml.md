@@ -1,4 +1,4 @@
-[Goto Wiki Home - Pixi DotNet ClassLibrary](https://github.com/JockHartvig/Pixi-DotNet-ClassLibrary/Wiki Home)
+[Goto Wiki Home - Pixi DotNet ClassLibrary](https://github.com/JockHartvig/Pixi-DotNet-ClassLibrary/Wiki-Home)
 
 **SimpleConfigurationXml** is a class for handling very simple configuration files in XML format.  
 
