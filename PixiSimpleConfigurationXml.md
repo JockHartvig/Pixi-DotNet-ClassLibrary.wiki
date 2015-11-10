@@ -84,7 +84,7 @@ None.
 
 ##Sample 1 - Create configuration file
 
-Code smaples will come soon.
+Code samples will come soon.
 Until then ref. the GitHub unit test project.
 
 1. Create an object of type PixiSimpleConfugartionXml.
