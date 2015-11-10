@@ -82,7 +82,7 @@ None.
 
 #Samples
 
-##Sample 1
+##Sample 1 - Create configuration file
 
 Code smaples will come soon.
 Until then ref. the GitHub unit test project.
