@@ -1,3 +1,5 @@
+[Goto wiki Home](https://github.com/JockHartvig/Pixi-DotNet-ClassLibrary/wiki)
+
 **SimpleConfigurationXml** is a class for handling very simple configuration files in XML format.  
 
 Supports reading, creating and updating simple configuration files in XML format like:
@@ -76,6 +78,8 @@ None.
 #Samples
 
 ##Sample 1
+
+
 
 
 [Goto wiki Home](https://github.com/JockHartvig/Pixi-DotNet-ClassLibrary/wiki)
