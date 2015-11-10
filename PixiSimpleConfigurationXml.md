@@ -19,13 +19,13 @@ Supports reading, creating and updating simple configuration files in XML format
 <td>Name </td> <td>Description</td>
 </tr>
 <tr>
-<td>FileFolder</td><td></td>
+<td>FileFolder</td><td>Gets or sets the folder name for the config file. E.g. C:\PixiTest </td>
 </tr>
 <tr>
-<td>FileName</td> <td></td>
+<td>FileName</td> <td>Gets or sets the file name for the config file. E.g. PixiConfig.cfg </td>
 </tr>
 <tr>
-<td>FilePath</td><td>Gets the physical path to the configuration file.</td>
+<td>FilePath</td><td>Read-only. Gets the physical path to the configuration file. Whenever Filename or FolderName is set, the FilePath is changed.  eg. C:\PixiTest\PixiConfig.CFG after setting both the above values.</td>
 </tr>
 </Table>
 ##Methods
@@ -79,6 +79,7 @@ None.
 
 ##Sample 1
 
+Will come soon.
 
 
 
