@@ -84,7 +84,8 @@ None.
 
 ##Sample 1
 
-Will come soon.
+Code smaples will come soon.
+Until then ref. the GitHub unit test project.
 
 1. Create an object of type PixiSimpleConfugartionXml.
 2. Add config items to the PixiConfigItems collection.
