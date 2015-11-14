@@ -56,6 +56,12 @@ Supports reading, creating and updating simple configuration files in XML format
 <tr>
 <td>SaveConfigFile(string, string)</td><td></td>
 </tr>
+<tr>
+<td>GetItemValue(string)</td><td></td>
+</tr>
+<tr>
+<td>SetItemValue(string, string)</td><td></td>
+</tr>
 </Table>
 
 
